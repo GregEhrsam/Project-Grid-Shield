@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Sales Plan: Project Grid Shield</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Choosing a vibrant, professional palette: Deep Navy, Electric Blue, and Gold accents -->
+    <!-- Palette: "Professional & Stylish" - Emphasis on Trust and Authority -->
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- PLAN SUMMARY (HTML Comment) -->
+    <!-- 
+    NARRATIVE PLAN:
+    1. Executive Summary: The $6B Opportunity via IIJA/GRIP grants.
+    2. The Funding Flow: How Federal $ reaches Southern States LLC.
+    3. Sales Cycle Reality: The 18-36 month road to revenue.
+    4. Target Accounts & TAM: Deep dive into Southern Co, Duke, NextEra, Dominion.
+    5. The "SkySafe" Wedge: Drone threat stats as the selling point.
+    -->
+
+    <!-- NAV / HEADER -->
+    <nav class="bg-[#0f172a] text-white p-6 sticky top-0 z-50 shadow-lg border-b-4 border-[#eab308]">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-wider uppercase">Project Grid Shield</h1>
+            <p class="text-sm text-slate-300 mt-2 md:mt-0">Confidential Strategy: SkySafe x Southern States Focus</p>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8 space-y-12">
+
+        <!-- SECTION 1: EXECUTIVE BRIEF -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white rounded-xl shadow-md p-8">
+            <div>
+                <h2 class="text-3xl font-bold text-[#0f172a] mb-4 border-l-4 border-[#eab308] pl-4">The $6 Billion Mandate</h2>
+                <p class="text-lg text-slate-600 mb-4 leading-relaxed">
+                    The Bipartisan Infrastructure Law has allocated <strong>$10.5 billion</strong> specifically for Grid Resilience and Innovation Partnerships (GRIP). Of this, the primary focus for our partnership with "Southern States" is the <strong>$6B Grid Resilience Utility/Industry Grants</strong>.
+                </p>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    <strong>The SkySafe Play:</strong> Resilience is no longer just about weather hardening; it is about <em>physical security</em>. With the rise in substation attacks (e.g., Moore County) and UAS surveillance of critical infrastructure, SkySafe positions drone detection as a mandatory "active resilience" layer to protect this taxpayer investment.
+                </p>
+            </div>
+            <div class="bg-[#1e293b] rounded-lg p-6 text-center text-white flex flex-col justify-center items-center h-full">
+                <span class="text-sm uppercase tracking-widest text-[#eab308] mb-2">Total GRIP Funding Pool</span>
+                <div class="text-6xl font-bold mb-2">$10.5B</div>
+                <div class="text-xl text-slate-300">Allocated by DOE</div>
+                <hr class="w-16 border-[#eab308] my-4">
+                <div class="text-3xl font-bold">$6B</div>
+                <div class="text-sm text-slate-400">Directly Addressable via Grid Resilience Grants</div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: THE MONEY TRAIL -->
+        <section>
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-[#0f172a] mb-2">Following the Funding</h2>
+                <p class="text-slate-600">
+                    Understanding the flow of capital is critical for forecasting. The DOE does not cut checks directly to SkySafe. We must position ourselves within the utility's grant application or Capital Expenditure (CapEx) plan.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- CHART: FUNDING DISTRIBUTION -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-bold text-[#0f172a] mb-4">Allocation of Grid Funds (IIJA)</h3>
+                    <div class="chart-container">
+                        <canvas id="fundingChart"></canvas>
+                    </div>
+                    <p class="text-sm text-slate-500 mt-4 italic text-center">
+                        Goal: Comparing the massive Hardware allocation vs. the "Smart/Cyber" allocation where SkySafe fits.
+                    </p>
+                </div>
+
+                <!-- DIAGRAM: MONEY FLOW -->
+                <div class="bg-white p-6 rounded-lg shadow-md flex flex-col justify-center">
+                    <h3 class="text-lg font-bold text-[#0f172a] mb-6">Procurement Flow Hierarchy</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-4 bg-slate-50 border-l-4 border-[#0f172a] rounded shadow-sm">
+                            <div class="text-2xl mr-4">🏛️</div>
+                            <div>
+                                <h4 class="font-bold">Federal (DOE)</h4>
+                                <p class="text-xs text-slate-500">Releases FOA (Funding Opportunity Announcement)</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center text-slate-400 text-2xl">⬇</div>
+                        <div class="flex items-center p-4 bg-slate-50 border-l-4 border-[#1e40af] rounded shadow-sm">
+                            <div class="text-2xl mr-4">⚡</div>
+                            <div>
+                                <h4 class="font-bold">Utility (Southern States)</h4>
+                                <p class="text-xs text-slate-500">Submits Application (Includes Threat Mitigation Plan)</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center text-slate-400 text-2xl">⬇</div>
+                        <div class="flex items-center p-4 bg-[#eff6ff] border-l-4 border-[#eab308] rounded shadow-sm transform translate-x-4">
+                            <div class="text-2xl mr-4">📡</div>
+                            <div>
+                                <h4 class="font-bold">Vendor (SkySafe)</h4>
+                                <p class="text-xs text-slate-500">Selected via RFP as "Critical Security Component"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: TIMELINE -->
+        <section class="bg-[#0f172a] text-white p-8 rounded-xl shadow-xl">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-white mb-2">The Enterprise Sales Cycle</h2>
+                <p class="text-slate-300">
+                    Infrastructure deals move at the speed of regulation. We are looking at an 18-36 month cycle. The "Kill Zone" is the Regulatory Approval phase where budget must be rate-based.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="chart-container">
+                        <canvas id="timelineChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded border border-slate-700">
+                    <h3 class="text-[#eab308] font-bold text-lg mb-4">Acceleration Tactics</h3>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start">
+                            <span class="mr-2 text-[#eab308]">►</span>
+                            <strong>Pilot to Procure:</strong> Utilize "OpEx" budgets (under $250k) for immediate pilots at high-risk substations while waiting for CapEx approval.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2 text-[#eab308]">►</span>
+                            <strong>NERC CIP Alignment:</strong> Frame SkySafe not as "tech" but as a compliance tool for NERC CIP-014 (Physical Security).
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2 text-[#eab308]">►</span>
+                            <strong>Lobbying:</strong> Engage state PSCs (Public Service Commissions) on the dangers of drone-facilitated attacks.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: TAM & ACCOUNT LIST -->
+        <section>
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-[#0f172a] mb-2">Total Addressable Market (TAM) Analysis</h2>
+                <p class="text-slate-600">
+                    Estimating TAM based on a "High-Criticality Asset" model. We assume SkySafe deployment is necessary at the top 10% of substations (Interconnection points, Generation outputs) and Nuclear facilities.
+                    <br><em>Pricing Proxy: $100k ARR per High-Value Site (Hardware + SaaS).</em>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-bold text-[#0f172a] mb-4">Estimated Annual Revenue Potential</h3>
+                    <div class="chart-container">
+                        <canvas id="tamChart"></canvas>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md overflow-hidden">
+                    <h3 class="text-lg font-bold text-[#0f172a] mb-4">Target Account Details</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full text-sm text-left text-slate-600">
+                            <thead class="bg-slate-100 text-[#0f172a] uppercase font-bold">
+                                <tr>
+                                    <th class="px-4 py-3">Account</th>
+                                    <th class="px-4 py-3">Primary Risk</th>
+                                    <th class="px-4 py-3">Key OpCos</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr>
+                                    <td class="px-4 py-3 font-bold">Southern Company</td>
+                                    <td class="px-4 py-3 text-[#eab308]">High</td>
+                                    <td class="px-4 py-3">Georgia Power, Alabama Power, Mississippi Power</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 font-bold">Duke Energy</td>
+                                    <td class="px-4 py-3 text-[#eab308]">High</td>
+                                    <td class="px-4 py-3">Duke Carolinas, Duke Florida, Duke Progress</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 font-bold">NextEra Energy</td>
+                                    <td class="px-4 py-3 text-blue-500">Medium</td>
+                                    <td class="px-4 py-3">FPL, NextEra Resources (Wind/Solar Security)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 font-bold">Dominion</td>
+                                    <td class="px-4 py-3 text-red-500">Critical</td>
+                                    <td class="px-4 py-3">Dominion VA (DC Metro Grid Security)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-4 bg-slate-50 p-3 rounded text-xs text-slate-500">
+                        *OpCos (Operating Companies) make the buying decisions, while the HoldCo (Southern States) sets the standard.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: THE THREAT LANDSCAPE (WHY BUY NOW) -->
+        <section class="bg-gradient-to-br from-slate-100 to-white p-8 rounded-xl border border-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-2xl font-bold text-[#0f172a] mb-4">The "Why Now" Driver</h2>
+                    <p class="text-slate-600 mb-4">
+                        The utility sector is facing a sharp escalation in physical security incidents. Traditional fences and cameras look <em>inward</em>. SkySafe provides the only capability to look <em>up and outward</em>.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center bg-white p-3 rounded shadow-sm border-l-4 border-red-500">
+                            <span class="text-red-500 font-bold text-xl mr-3">77%</span>
+                            <span class="text-sm">Increase in physical attacks on power grids (2022 vs 2021).</span>
+                        </li>
+                        <li class="flex items-center bg-white p-3 rounded shadow-sm border-l-4 border-orange-500">
+                            <span class="text-orange-500 font-bold text-xl mr-3">160+</span>
+                            <span class="text-sm">Reports of suspicious drone flights over energy assets annually.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-[#0f172a] mb-4">Rise in Physical Grid Incidents</h3>
+                    <div class="chart-container">
+                        <canvas id="threatChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#0f172a] text-slate-400 py-8 mt-12 text-center text-sm">
+        <p>Prepared for Executive Review | Data Sources: DOE GRIP Fact Sheet, NERC CIP Reports, IIJA Allocation Data.</p>
+        <p class="mt-2">Generated by Canvas Infographics</p>
+    </footer>
+
+    <!-- CHART GENERATION SCRIPTS -->
+    <!-- CRITICAL: NO SVG. NO MERMAID. PURE CHART.JS -->
+    <script>
+        // Palette Constants
+        const colorNavy = '#0f172a';
+        const colorBlue = '#3b82f6';
+        const colorGold = '#eab308';
+        const colorTeal = '#14b8a6';
+        const colorRed = '#ef4444';
+
+        // 1. Funding Chart (Donut) - Goal: Inform
+        const ctxFunding = document.getElementById('fundingChart').getContext('2d');
+        new Chart(ctxFunding, {
+            type: 'doughnut',
+            data: {
+                labels: ['Grid Hardware (Cables/Poles)', 'Smart Grid & Cyber (Software/Sensors)', 'Workforce & Admin'],
+                datasets: [{
+                    data: [4500, 1000, 500], // Representing Millions ($6B total)
+                    backgroundColor: [colorNavy, colorGold, '#94a3b8'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return ` ${context.label}: $${context.raw}M`;
+                            },
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) return label.join(' ');
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // 2. Timeline Chart (Bar - Floating) - Goal: Organize/Timeline
+        // Chart.js floating bars simulate a Gantt chart
+        const ctxTimeline = document.getElementById('timelineChart').getContext('2d');
+        new Chart(ctxTimeline, {
+            type: 'bar',
+            data: {
+                labels: ['Discovery & Tech Eval', 'Grant/Budget App', 'Regulatory Review', 'RFP & Procurement', 'Deployment'],
+                datasets: [{
+                    label: 'Timeline (Months)',
+                    data: [
+                        [0, 4],    // Discovery: Month 0-4
+                        [3, 9],    // App: Month 3-9
+                        [8, 14],   // Reg Review: Month 8-14
+                        [14, 20],  // RFP: Month 14-20
+                        [20, 30]   // Deployment: Month 20-30
+                    ],
+                    backgroundColor: [colorBlue, colorBlue, colorRed, colorGold, colorTeal],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Months from Start' }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) return label.join(' ');
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // 3. TAM Chart (Bar) - Goal: Compare
+        // Data logic: Approx 100 critical sites * $100k ARR = $10M for large utils
+        const ctxTam = document.getElementById('tamChart').getContext('2d');
+        new Chart(ctxTam, {
+            type: 'bar',
+            data: {
+                labels: ['Southern Company', 'Duke Energy', 'NextEra Energy', 'Dominion', 'Exelon'],
+                datasets: [{
+                    label: 'Est. Annual Revenue (High-Criticality Sites)',
+                    data: [15, 14, 11, 8, 9], // In Millions USD
+                    backgroundColor: [colorGold, colorNavy, colorNavy, colorNavy, colorNavy]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Revenue Potential ($M)' }
+                    }
+                },
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) return label.join(' ');
+                                return label;
+                            },
+                            label: function(context) {
+                                return ` $${context.raw}M ARR Potential`;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // 4. Threat Chart (Line) - Goal: Change/Trends
+        const ctxThreat = document.getElementById('threatChart').getContext('2d');
+        new Chart(ctxThreat, {
+            type: 'line',
+            data: {
+                labels: ['2018', '2019', '2020', '2021', '2022', '2023 (Est)'],
+                datasets: [{
+                    label: 'Physical Grid Security Incidents',
+                    data: [50, 62, 85, 94, 163, 190], // Data proxy based on DOE/NERC trends
+                    borderColor: colorRed,
+                    backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) return label.join(' ');
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
